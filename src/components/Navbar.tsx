@@ -29,20 +29,20 @@ export default function Navbar() {
   return (
     <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'bg-white/95 backdrop-blur-sm border-b border-border py-3' : 'bg-transparent py-6'}`}>
       <div className="container mx-auto px-6 flex justify-between items-center max-w-6xl">
-        <Link href="/" className="flex items-center gap-3 group">
-          <div className="relative w-32 h-32 transition-transform group-hover:scale-110 duration-500">
+        <Link href="/" className="flex items-center gap-2 md:gap-3 group">
+          <div className="relative w-16 h-16 md:w-32 md:h-32 transition-transform group-hover:scale-110 duration-500">
             <Image 
               src="/logo.png" 
               alt="Green Field Apartments Logo" 
               fill 
-              sizes="128px"
+              sizes="(max-width: 768px) 64px, 128px"
               className="object-contain"
               priority
             />
           </div>
           <div className="flex flex-col leading-none">
-            <span className="text-3xl font-black text-black tracking-tighter">GREEN FIELD</span>
-            <span className="text-[12px] font-bold text-primary tracking-[0.3em] uppercase">Apartments</span>
+            <span className="text-xl md:text-3xl font-black text-black tracking-tighter">GREEN FIELD</span>
+            <span className="text-[10px] md:text-[12px] font-bold text-primary tracking-[0.3em] uppercase">Apartments</span>
           </div>
         </Link>
 
