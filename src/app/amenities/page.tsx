@@ -72,7 +72,7 @@ export default function Amenities() {
               <div className="relative aspect-[4/3] w-full rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white">
                 <Image
                   src="/img/img6.png"
-                  alt="Our Amenities"
+                  alt="Premium Amenities and Greenery Views at Green Field Apartments"
                   fill
                   className="object-cover"
                   priority

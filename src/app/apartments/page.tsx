@@ -60,7 +60,7 @@ export default function Apartments() {
               <div className="relative aspect-[4/3] w-full rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white">
                 <Image
                   src="/img/img5.png"
-                  alt="Green Field Interior"
+                  alt="Premium Room Interior with Nature View at Green Field Apartments Wayanad"
                   fill
                   className="object-cover"
                   priority
@@ -90,11 +90,11 @@ export default function Apartments() {
                 {/* Images Container */}
                 <div className="space-y-6">
                    <div className="relative aspect-[4/3] rounded-[2rem] overflow-hidden shadow-lg border border-border">
-                      <Image src="/img/img8.png" alt="Premium Bedroom" fill className="object-cover" />
+                      <Image src="/img/img8.png" alt="Comfortable Premium Bedroom at Green Field Apartments" fill className="object-cover" />
                       <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-widest text-primary">Private Bedroom</div>
                    </div>
                    <div className="relative aspect-[4/3] rounded-[2rem] overflow-hidden shadow-lg border border-border">
-                      <Image src="/img/img2.png" alt="Attached Bathroom" fill className="object-cover" />
+                      <Image src="/img/img2.png" alt="Clean Attached Bathroom at Green Field Apartments" fill className="object-cover" />
                       <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-4 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-widest text-primary">Attached Bathroom</div>
                    </div>
                 </div>
@@ -157,7 +157,7 @@ export default function Apartments() {
                   </div>
                   
                   <div className="order-1 lg:order-2 relative aspect-[4/3] rounded-[2rem] overflow-hidden shadow-xl border-4 border-white">
-                     <Image src="/img/img7.png" alt="Common Kitchen" fill className="object-cover" />
+                     <Image src="/img/img7.png" alt="Fully Equipped Common Kitchen at Green Field Apartments Wayanad" fill className="object-cover" />
                   </div>
                </div>
             </motion.div>

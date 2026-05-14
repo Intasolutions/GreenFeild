@@ -99,14 +99,13 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6">
+        <div className="pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
           <p className="text-[10px] font-bold text-white/20 uppercase tracking-widest">
             © 2026 Green Field Apartments. All rights reserved.
           </p>
-          <div className="flex gap-8">
-             <Link href="#" className="text-[10px] font-bold text-white/20 uppercase tracking-widest hover:text-white transition-colors">Privacy Policy</Link>
-             <Link href="#" className="text-[10px] font-bold text-white/20 uppercase tracking-widest hover:text-white transition-colors">Terms of Service</Link>
-          </div>
+          <p className="text-[10px] font-bold text-white/20 uppercase tracking-widest">
+            Developed & Maintained by <a href="https://in-tasolutions.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">IN-TA Solutions</a>
+          </p>
         </div>
       </div>
     </footer>

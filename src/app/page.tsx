@@ -102,7 +102,7 @@ export default function Home() {
               >
                 <Image
                   src="/img/img1.png"
-                  alt="Green Field Apartments"
+                  alt="Green Field Apartments Wayanad - Premium Boutique Stay Exterior"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover scale-110"
@@ -156,7 +156,7 @@ export default function Home() {
                 className="bg-white rounded-3xl overflow-hidden shadow-sm border border-border group hover:shadow-md transition-all"
               >
                 <div className="relative aspect-[4/3] overflow-hidden">
-                  <Image src={card.img} alt={card.title} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
+                  <Image src={card.img} alt={`${card.title} - Green Field Apartments Mananthavady`} fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
                 </div>
                 <div className="p-8 space-y-2">
                   <h3 className="text-xl font-bold">{card.title}</h3>

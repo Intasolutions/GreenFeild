@@ -1,8 +1,11 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Book Your Stay",
-  description: "Ready to visit Wayanad? Contact us or book your stay at Green Field Apartments via WhatsApp. We are located in Mananthavady, Kerala.",
+  title: "Contact & Booking",
+  description: "Book your premium stay at Green Field Apartments, Mananthavady, Wayanad. Contact us for inquiries or instant bookings via WhatsApp.",
+  alternates: {
+    canonical: '/contact',
+  },
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

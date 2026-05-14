@@ -65,7 +65,7 @@ export default function Gallery() {
               <div className="relative aspect-[4/3] w-full rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white">
                 <Image
                   src="/img/img7.png"
-                  alt="Gallery Hero"
+                  alt="Modern Common Kitchen at Green Field Apartments Wayanad"
                   fill
                   className="object-cover"
                   priority
@@ -92,7 +92,7 @@ export default function Gallery() {
               >
                 <Image 
                   src={src} 
-                  alt={`Gallery Image ${i + 1}`} 
+                  alt={`Green Field Apartments Wayanad Gallery Image ${i + 1} - Premium Room and Interior`} 
                   width={800} 
                   height={1000} 
                   className="w-full h-auto object-cover transition-transform duration-1000 group-hover:scale-110 grayscale-[50%] group-hover:grayscale-0"
